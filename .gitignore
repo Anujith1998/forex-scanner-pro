@@ -1,0 +1,6 @@
+# Local database holds saved API keys and your trade journal (unencrypted)
+forex_trades.db
+*.db
+.streamlit/secrets.toml
+__pycache__/
+.pytest_cache/
